@@ -1,0 +1,14 @@
+Administrator
+nobody
+root
+daemon
+bin
+sys
+sync
+games
+man
+lp
+mail
+news
+uucp
+proxy
