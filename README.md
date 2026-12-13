@@ -172,12 +172,11 @@ cenário FTP.
 │   ├── 04_smb_enum.sh
 │   ├── 05_smb_spray.sh
 │   └── recon/, resultados/     # saídas geradas pelos scripts
-├── wordlists/
-│   ├── usuarios.txt
-│   ├── senhas.txt
-│   ├── senhas-spray.txt
-│   └── usuarios-smb.txt
-└── images/                     # capturas de tela do processo
+└── wordlists/
+    ├── usuarios.txt
+    ├── senhas.txt
+    ├── senhas-spray.txt
+    └── usuarios-smb.txt
 ```
 
 ## Aprendizados
