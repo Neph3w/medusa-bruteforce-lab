@@ -13,5 +13,3 @@ imagens/
 .env
 *.key
 *.pem
-resultados/*-bruteforce.txt
-resultados/smb-spraying.txt
