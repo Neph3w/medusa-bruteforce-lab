@@ -1,0 +1,43 @@
+DVWA Brute Force - http://192.168.56.40/dvwa
+Usuarios: ../wordlists/usuarios.txt | Senhas: ../wordlists/senhas.txt
+
+[falhou] msfadmin:msfadmin
+[falhou] msfadmin:password
+[falhou] msfadmin:123456
+[falhou] msfadmin:toor
+[falhou] msfadmin:user
+[falhou] msfadmin:abc123
+[falhou] msfadmin:admin
+[falhou] user:msfadmin
+[falhou] user:password
+[falhou] user:123456
+[falhou] user:toor
+[falhou] user:user
+[falhou] user:abc123
+[falhou] user:admin
+[falhou] service:msfadmin
+[falhou] service:password
+[falhou] service:123456
+[falhou] service:toor
+[falhou] service:user
+[falhou] service:abc123
+[falhou] service:admin
+[falhou] postgres:msfadmin
+[falhou] postgres:password
+[falhou] postgres:123456
+[falhou] postgres:toor
+[falhou] postgres:user
+[falhou] postgres:abc123
+[falhou] postgres:admin
+[falhou] admin:msfadmin
+[SUCESSO] admin:password
+[falhou] root:msfadmin
+[falhou] root:password
+[falhou] root:123456
+[falhou] root:toor
+[falhou] root:user
+[falhou] root:abc123
+[falhou] root:admin
+
+--- RESUMO ---
+Credenciais validas: admin:password
