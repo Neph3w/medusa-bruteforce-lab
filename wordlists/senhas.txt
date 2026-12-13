@@ -1,0 +1,8 @@
+# Senhas comuns/padroes para o lab educacional (Metasploitable2/DVWA)
+msfadmin
+password
+123456
+toor
+user
+abc123
+admin

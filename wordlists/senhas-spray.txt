@@ -1,0 +1,4 @@
+# Senhas para password spraying SMB (poucas senhas x muitos usuarios, evita lockout)
+password
+123456
+admin

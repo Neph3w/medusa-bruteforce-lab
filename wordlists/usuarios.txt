@@ -1,0 +1,7 @@
+# Usuarios comuns/conhecidos do Metasploitable2 e DVWA (lab educacional)
+msfadmin
+user
+service
+postgres
+admin
+root
