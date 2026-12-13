@@ -1,0 +1,17 @@
+# VirtualBox machines and local appliance files
+Kali-Lab/
+Metasploitable2-Lab/
+imagens/
+*.vdi
+*.vmdk
+*.vbox
+*.7z
+*.zip
+*.part
+
+# Local runtime output and secrets
+.env
+*.key
+*.pem
+resultados/*-bruteforce.txt
+resultados/smb-spraying.txt
