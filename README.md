@@ -1,3 +1,11 @@
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-OS-557C94?logo=kalilinux&logoColor=white)
+![Medusa](https://img.shields.io/badge/Medusa-v2.3-c1121f)
+![Nmap](https://img.shields.io/badge/Nmap-7.99-2e7d32)
+![DVWA](https://img.shields.io/badge/DVWA-Target-orange)
+![Samba/SMB](https://img.shields.io/badge/Samba%2FSMB-3.0.20-6c757d)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-T1110%20Brute%20Force-000000)
+
 # Força Bruta com Medusa — Kali Linux vs. Metasploitable2 / DVWA
 
 > **Aviso de uso ético:** todos os testes deste repositório foram executados
